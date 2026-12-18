@@ -1,0 +1,18 @@
+MEDIRUSH - VIVA FRIENDLY ASM VERSION
+
+Important ideas to prepare:
+1. main.asm / engine.asm: program flow and one simulation tick (console / GUI versions).
+2. utils.asm: linear congruential random generator; byte copying and string loops.
+3. map.asm: 2D map stored as a one-dimensional array using row*64+column.
+4. graph.asm: BFS uses a queue to find shortest paths.
+5. heap.asm: binary min-heap keeps the most urgent patient at the root.
+6. patient.asm: patient records, severity aging, treatment completion.
+7. hospital.asm: bed availability is stored as an 8-bit bitmask in a DWORD.
+8. ambulance.asm: dispatcher assigns an idle ambulance and moves it along a BFS path.
+9. stats.asm: integer statistics, bubble sort, and binary search by patient ID.
+10. fileio.asm: converts patient fields to text and reads/writes the log file.
+11. ui.asm: console screens and alert display.
+12. extras.asm: manual patient creation, FCFS-vs-urgent comparison, and deletion.
+
+MASM features still used: PROC/ENDP, INVOKE, USES, LOCAL, STRUCT, UNION, and ASSUME.
+These are standard MASM features. The project is 32-bit and must be built as Win32.
